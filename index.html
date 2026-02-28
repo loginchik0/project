@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Far Cry 3 — Персонажи</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=PT+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Главный экран со списком персонажей -->
+        <div id="main-screen" class="screen active">
+            <header>
+                <div class="header-content">
+                    <h1><span class="game-title">FAR CRY 3</span> ПЕРСОНАЖИ</h1>
+                    <p>Полный справочник героев островов Рук</p>
+                </div>
+                <div class="rasta-decoration"></div>
+            </header>
+
+            <main>
+                <div class="intro">
+                    <p>Far Cry 3 рассказывает историю Джейсона Броди и его друзей, оказавшихся в плену на тропических островах Рук. Чтобы выжить и спасти близких, Джейсону предстоит столкнуться с безумными пиратами, безжалостными наёмниками и собственными демонами.</p>
+                </div>
+
+                <div id="characters-grid" class="characters-grid">
+                    <!-- Персонажи будут загружены динамически -->
+                </div>
+            </main>
+
+            <footer>
+                <p>Справочник персонажей Far Cry 3 &copy; 2026</p>
+            </footer>
+        </div>
+
+        <!-- Экран детальной информации о персонаже -->
+        <div id="detail-screen" class="screen">
+            <button id="back-button" class="back-button">
+                <i class="fas fa-arrow-left"></i> Назад к списку персонажей
+            </button>
+            
+            <div id="character-detail" class="character-detail">
+                <!-- Детали персонажа будут загружены динамически -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
